@@ -1,3 +1,4 @@
+>Samenvatting - Deployment Strategie
 In samenwerking met mijn klasgenoot Ralph heb ik een grondig onderzoek uitgevoerd naar de meest geschikte deployment methode voor onze opdracht/website. Mijn focus lag op het documenteren van deze bevindingen om het team een duidelijk inzicht te bieden in onze strategische besluitvorming. 
 
 De conclusie van het onderzoek is vastgelegd in een duidelijke besluitvorming: we hebben gekozen voor Server-Side Rendering (SSR) als de optimale deployment methode voor onze website. Dit besluit is niet alleen vastgelegd in de documentatie, maar ik heb ook proactief gehandeld door de informatie te delen met teamleden. Ik heb hen op de hoogte gehouden door een link naar de documentatie te sturen, waardoor een consistente aanpak wordt gewaarborgd tijdens het verdere ontwikkelingsproces. Hier is een screenshot van het moment waarop ik de documentatie met het team heb gedeeld:
