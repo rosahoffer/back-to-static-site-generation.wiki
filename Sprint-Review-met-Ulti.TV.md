@@ -2,7 +2,7 @@
 
 > Sprint Review 20 december - Met Milan
 
-Op woensdag 20 december hebben wij een sprint review gehouden met onze opdrachtgevers Milan en Tom. Tijdens deze sessie hebben we onze voortgang gepresenteerd en de genomen beslissingen toegelicht. Deze documentatie vat de bevindingen van Milan samen en geeft inzicht in de besproken punten met betrekking tot SSR, SSG, Atomic Design en de focus op front-end en back-end ontwikkelingen.
+Op woensdag 20 december hebben wij een sprint review gehouden met onze opdrachtgever Milan. Tijdens deze sessie hebben we onze voortgang gepresenteerd en de genomen beslissingen toegelicht. Deze documentatie vat de bevindingen van Milan samen en geeft inzicht in de besproken punten met betrekking tot SSR, SSG, Atomic Design en de focus op front-end en back-end ontwikkelingen.
 
 ## Milan's Feedback
 Milan, een van onze opdrachtgevers, deelde enkele waardevolle inzichten en suggesties tijdens de sprint review:
