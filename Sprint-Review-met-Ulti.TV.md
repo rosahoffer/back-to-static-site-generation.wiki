@@ -44,6 +44,7 @@ _**Specifieke Functionaliteiten**_
 - **Could-Haves**:
   - Chrome-extension die data kan laten zien.
   - Meerdere landingspagina's op basis van eindgebruikers.
+  - Responsive design
 
 ### Belangrijke Overweging
 - **Complexiteit**: Overweeg functionaliteiten te coderen die buiten Tom's expertise vallen.
